@@ -1,149 +1,78 @@
-<div align="center">
-
 # Hi, I'm Murali G U 👋
 
-### Aspiring Data Analyst | MSc IT (Data Science)
+### Aspiring Data Analyst | MSc IT (Data Science) | Python | SQL | Power BI
 
-Turning data into meaningful insights.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7c6cf2?style=for-the-badge)](https://murali123542.github.io/murali-data-analyst-portfolio/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murali-g-u-344b48429/)
-[![GitHub](https://img.shields.io/badge/GitHub-Murali123542-181717?style=for-the-badge&logo=github)](https://github.com/Murali123542)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I am currently pursuing an **MSc IT (Data Science)** at **CMR University**. I am passionate about data analytics, data visualization, and transforming raw data into meaningful insights.
-
-I completed a two-month **Data Analyst Internship at Sawara Solutions Private Limited (Promilo)**, where I worked with application and institutional data, supported data cleaning and validation, explored trends, and contributed to Power BI reporting.
-
-I enjoy solving problems, exploring datasets, learning new technologies, and communicating analytical findings.
-
-I am actively interested in entry-level **Data Analyst opportunities** where I can apply my technical skills and grow professionally.
-
----
-
-## 🧰 Technical Skills
-
-| Category | Skills |
-|---|---|
-| Programming | Python, SQL |
-| Python Libraries | Pandas, NumPy |
-| Data Visualization | Power BI, Tableau, Matplotlib |
-| Spreadsheet | Microsoft Excel |
-| Databases | MySQL, Oracle SQL |
-| Analytics | Data Cleaning, Data Validation, EDA |
-| Reporting | Dashboard Development, Data Reporting |
-
----
-
-## 🚀 Featured Projects
-
-### 1. College Analytics Dashboard
-
-**Technologies:** Power BI, Excel, Data Analytics
-
-- Analyzed college and application datasets.
-- Developed interactive KPI cards and visual reports.
-- Created month-wise application trend analysis.
-- Added course and college-level filtering.
-- Included data-quality reporting to identify missing and inconsistent records.
-
-**Objective:** Transform institutional data into meaningful information that supports better analysis and decision-making.
-
-### 2. IntelliEDA – AI-Powered Automated EDA Platform
-
-**Technologies:** Python, Pandas, Data Visualization
-
-- Designed an automated exploratory data analysis workflow.
-- Focused on dataset preparation and data cleaning.
-- Explored statistical distributions and patterns.
-- Generated data visualizations.
-- Summarized analytical findings.
-
-**Objective:** Simplify the initial data analysis process and reduce repetitive exploratory analysis tasks.
-
-### 3. KrishiZen AI – Intelligent Smart Farming Chatbot
-
-**Technologies:** Python, Streamlit, NLP, Google Gemini AI
-
-- Developed an AI-assisted agriculture chatbot.
-- Designed crop recommendation functionality.
-- Included plant-disease guidance.
-- Supported multilingual agricultural assistance.
-- Used conversational AI to make farming information accessible.
-
-**Objective:** Combine artificial intelligence and technology to support farmers with accessible agricultural information.
-
----
+I am currently pursuing MSc IT (Data Science) at CMR University. I enjoy working with data, discovering patterns, creating dashboards and transforming raw data into meaningful insights.
 
 ## 💼 Internship Experience
-
-**Data Analyst Intern**
-
-Sawara Solutions Private Limited (Promilo)
-
-Duration: Two months
-
-Responsibilities:
+**Data Analyst Intern – Sawara Solutions Private Limited (Promilo)**  
+Duration: 2 Months
 
 - Worked with application and institutional datasets.
-- Supported data cleaning and validation.
-- Explored data patterns and trends.
-- Contributed to Power BI reporting workflows.
-- Helped organize information for analysis and reporting.
+- Performed data cleaning, validation and analysis.
+- Used Python, Pandas, SQL and Excel.
+- Created Power BI dashboards and KPI reports.
 
----
+## 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, EDA, Data Cleaning
+- **Visualization:** Power BI, Tableau, Matplotlib
+- **Database:** MySQL, Oracle SQL, ADBMS
+- **Tools:** Excel, Jupyter Notebook, VS Code
+- **Emerging Technologies:** AI, Machine Learning, Cloud Computing
+
+## 🚀 Practical Skills
+
+- Data cleaning and preprocessing
+- Exploratory Data Analysis
+- SQL queries and database management
+- Excel reporting and Pivot Tables
+- Power BI dashboards and KPI reporting
+- Data visualization and interpretation
+- Basic AI and Machine Learning concepts
+- Cloud computing fundamentals
+
+## 📊 Featured Projects
+
+### 1. College Analytics Dashboard
+**Technologies:** Power BI, Excel, Data Analytics
+
+- Created an interactive dashboard for college data analysis.
+- Developed KPI cards, charts and filters.
+- Analysed monthly, course-wise and college-wise trends.
+
+### 2. IntelliEDA – Automated EDA Platform
+**Technologies:** Python, Pandas, NumPy
+
+- Developed a platform for automated exploratory data analysis.
+- Supported dataset exploration and statistical summaries.
+- Performed data cleaning and generated visualizations.
+
+### 3. KrishiZen AI – Smart Farming Chatbot
+**Technologies:** Python, Streamlit, NLP, Google Gemini AI
+
+- Developed an AI-powered chatbot for agricultural guidance.
+- Integrated Google Gemini AI for conversational responses.
+- Designed a user-friendly Streamlit interface.
 
 ## 🎓 Education
 
-**Master of Science in Information Technology (Data Science)**
-
-CMR University  
-2025–2027 | Currently Pursuing
-
-**Bachelor of Science in Computer Science**
-
-Sahyadri Science College, Shivamogga  
-2022–2025
-
----
+- MSc IT (Data Science) – CMR University (2025–2027)
+- BSc Computer Science – Sahyadri Science College (2022–2025)
 
 ## 📜 Certifications
 
-1. BE10X – AI Tools & Claude Workshop
-2. Deloitte – Data Analytics Job Simulation (Forage)
-3. Python for Data Analytics
-4. Advanced R Programming for Data Analytics
+- Deloitte Data Analytics Job Simulation – Forage
+- BE10X AI Tools & Claude Workshop
+- Python for Data Analytics
+- Advanced R Programming for Data Analytics
 
----
+## 🔗 Connect With Me
 
-## 🌱 Currently Learning
-
-- Advanced Python for Data Analytics
-- SQL Query Optimization
-- Power BI Dashboard Development
-- Advanced Data Visualization
-- Machine Learning Fundamentals
-
----
-
-## 🤝 Connect With Me
-
-- **Portfolio:** https://murali123542.github.io/murali-data-analyst-portfolio/
 - **LinkedIn:** https://www.linkedin.com/in/murali-g-u-344b48429/
+- **Portfolio:** https://murali123542.github.io/murali-data-analyst-portfolio/
 - **GitHub:** https://github.com/Murali123542
 
 ---
-
-<div align="center">
-
-### Thanks for visiting my GitHub profile! 👋
-
-**Turning data into insights, one project at a time.**
-
-</div>
+⭐ Always learning, building projects and exploring data!
